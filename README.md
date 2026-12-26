@@ -15,9 +15,9 @@
 
 ## About
 
-I am an electrical engineering student at Islamic Azad University, Science and Research Branch, with a focus on robotics, intelligent automation and modern software engineering.
+I am an electrical engineering student at Islamic Azad University, Science and Research Branch, and co-founder and CEO of TakinTech. My hands-on robotics journey began in 2016, bringing together electronics, programming, mechanical design and team-based research.
 
-At TakinTech, I explore how research, engineering and reliable software can become practical technology. I also value knowledge sharing, open-source collaboration and accessible engineering education.
+I am interested in turning engineering research into practical, reliable technology. Alongside product development, I value knowledge sharing, open-source collaboration and accessible engineering education.
 
 ## Engineering focus
 
@@ -30,6 +30,7 @@ At TakinTech, I explore how research, engineering and reliable software can beco
 
 - **FIRA Eurasia Robotics and AI Competition · 2024** — first place in the Smart Home League, with best technical team and super-team honors.
 - **Iranian Technology Olympiad · 2024** — third place in the Smart Home robotics league.
+- **FIRA World Robotics Competition · 2023** — first place in branding, Innovation and Business League.
 
 Further education, experience and competition details are available on [LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/).
 
