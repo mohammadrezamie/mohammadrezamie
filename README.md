@@ -1,32 +1,40 @@
-# Seyed Mohammadreza Miremadi
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Seyed Mohammadreza Miremadi — Robotics, Automation and Artificial Intelligence" width="100%" />
+</p>
 
-Electrical engineering student at Islamic Azad University, Science and Research Branch · Robotics, automation & AI · TakinTech
+<h3 align="center">Engineering intelligent systems at the intersection of hardware and software.</h3>
 
-I build at the intersection of robotics, embedded software and intelligent systems. My work combines hands-on engineering, open-source development and accessible technical education. I have also served as an elected student representative, helping coordinate course planning and academic needs.
+<p align="center">
+  <a href="https://ceo.tnacompany.ir">Website</a> &nbsp;·&nbsp;
+  <a href="https://tnacompany.ir">TakinTech</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/seyedmohammadrezamiremadi/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/mohammadreza_mie/">Instagram</a>
+</p>
 
-### Selected projects
+---
 
-| Project | Focus |
-| --- | --- |
-| [Mano Studio](https://github.com/mohammadrezamie/mano-studio) | A bilingual, interactive environment for learning computer architecture, RTL, assembly, and CPU simulation. |
-| [VahedChi / DarsChin](https://github.com/mohammadrezamie/DarsChin) | Academic course planning and scheduling tools for students and university teams. |
-| [University Course Scheduler](https://github.com/mohammadrezamie/university-course-scheduler) | Collaborative course scheduling and timetable optimization. |
-| [CleanMind AI Lab](https://github.com/mohammadrezamie/cleanmind-ai-lab) | An interactive robotics and AI simulation for autonomous vacuum-cleaner algorithms. |
+## About
 
-### Selected recognition
+I am an electrical engineering student at Islamic Azad University, Science and Research Branch, with a focus on robotics, intelligent automation and modern software engineering.
 
-- **FIRA Eurasia Robotics and AI Competition (2024):** Smart Home League first-place team, with best technical team and super-team honors.
-- **Iranian Technology Olympiad (2024):** Smart Home robotics team, third place.
+At TakinTech, I explore how research, engineering and reliable software can become practical technology. I also value knowledge sharing, open-source collaboration and accessible engineering education.
 
-[More about my education, projects and recognition on LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/).
+## Engineering focus
 
-### Areas of interest
+- **Robotics & automation** — autonomous systems, sensing, control and integration.
+- **Embedded & digital systems** — electronics, computer architecture and firmware.
+- **Applied AI** — intelligent decision-making, simulation and data-driven systems.
+- **Software engineering** — reliable architecture, testability and product development.
 
-- Robotics, embedded systems and intelligent automation
-- Computer architecture and digital design
-- Artificial intelligence and software engineering
-- Accessible engineering education and open-source tools
+## Recognition
 
-### Connect
+- **FIRA Eurasia Robotics and AI Competition · 2024** — first place in the Smart Home League, with best technical team and super-team honors.
+- **Iranian Technology Olympiad · 2024** — third place in the Smart Home robotics league.
 
-[Personal website](https://ceo.tnacompany.ir) · [TakinTech](https://tnacompany.ir) · [LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/) · [Instagram](https://www.instagram.com/mohammadreza_mie/)
+Further education, experience and competition details are available on [LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/).
+
+---
+
+<p align="center">
+  <sub>Curiosity. Craftsmanship. Continuous improvement.</sub>
+</p>

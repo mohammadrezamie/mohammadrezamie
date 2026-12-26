@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Seyed Mohammadreza Miremadi</title>
+  <desc id="desc">A navy engineering portfolio header with restrained cyan and gold accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081322"/>
+      <stop offset="1" stop-color="#111F32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38D9E7"/>
+      <stop offset="1" stop-color="#C9A963"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#90B3D1" stroke-width="1" opacity=".10"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1278" height="358" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="360" fill="url(#background)"/>
+    <rect x="820" width="460" height="360" fill="url(#grid)" />
+    <g fill="none" stroke="#38D9E7" stroke-width="2.3" opacity=".32">
+      <path d="M1280 60H1116L1060 116H910"/>
+      <path d="M1280 142H1162L1108 196H988L924 260H852"/>
+      <path d="M1280 284H1180L1134 330H1034"/>
+      <circle cx="910" cy="116" r="5" fill="#38D9E7"/>
+      <circle cx="852" cy="260" r="5" fill="#38D9E7"/>
+      <circle cx="1034" cy="330" r="5" fill="#38D9E7"/>
+    </g>
+    <g fill="none" stroke="#C9A963" stroke-width="1.6" opacity=".40">
+      <path d="M1002 25V72L1044 114"/>
+      <path d="M1162 196V237L1114 285V330"/>
+      <path d="M1280 220H1211L1184 247"/>
+      <circle cx="1002" cy="25" r="4" fill="#C9A963"/>
+      <circle cx="1114" cy="330" r="4" fill="#C9A963"/>
+    </g>
+    <rect x="60" y="60" width="76" height="4" rx="2" fill="url(#accent)"/>
+    <text x="60" y="99" fill="#A5B9CF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="3.5">ENGINEERING / TECHNOLOGY</text>
+    <text x="56" y="175" fill="#F4F7FC" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.7">Seyed Mohammadreza</text>
+    <text x="56" y="243" fill="#F4F7FC" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.2">Miremadi</text>
+    <text x="60" y="302" fill="#C4D5E8" font-family="Arial, Helvetica, sans-serif" font-size="27">Robotics · Automation · Artificial Intelligence</text>
+    <rect x="1" y="1" width="1278" height="358" rx="24" fill="none" stroke="#2B425D" stroke-width="2"/>
+  </g>
+</svg>
