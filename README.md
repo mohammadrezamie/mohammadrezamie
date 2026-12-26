@@ -1,8 +1,8 @@
 # Seyed Mohammadreza Miremadi
 
-Electrical engineering student · Robotics, automation & AI · TakinTech
+Electrical engineering student at Islamic Azad University, Science and Research Branch · Robotics, automation & AI · TakinTech
 
-I’m interested in making technical ideas practical, from digital systems and embedded software to intelligent automation and educational tools. I enjoy building projects that are understandable, testable, and useful outside the classroom.
+I build at the intersection of robotics, embedded software and intelligent systems. My work combines hands-on engineering, open-source development and accessible technical education. I have also served as an elected student representative, helping coordinate course planning and academic needs.
 
 ### Selected projects
 
@@ -12,6 +12,13 @@ I’m interested in making technical ideas practical, from digital systems and e
 | [VahedChi / DarsChin](https://github.com/mohammadrezamie/DarsChin) | Academic course planning and scheduling tools for students and university teams. |
 | [University Course Scheduler](https://github.com/mohammadrezamie/university-course-scheduler) | Collaborative course scheduling and timetable optimization. |
 | [CleanMind AI Lab](https://github.com/mohammadrezamie/cleanmind-ai-lab) | An interactive robotics and AI simulation for autonomous vacuum-cleaner algorithms. |
+
+### Selected recognition
+
+- **FIRA Eurasia Robotics and AI Competition (2024):** Smart Home League first-place team, with best technical team and super-team honors.
+- **Iranian Technology Olympiad (2024):** Smart Home robotics team, third place.
+
+[More about my education, projects and recognition on LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/).
 
 ### Areas of interest
 
