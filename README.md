@@ -28,8 +28,8 @@ I am interested in turning engineering research into practical, reliable technol
 
 ## Recognition
 
-- **FIRA Eurasia Robotics and AI Competition · 2024** — first place in the Smart Home League as an independent entrant, with best technical team and super-team honors.
-- **Iranian Technology Olympiad · 2024** — third place in the Smart Home robotics league as an independent entrant.
+- **FIRA Eurasia Robotics and AI Competition · 2024** — first place in the Smart Home League, with best technical team and super-team honors.
+- **Iranian Technology Olympiad · 2024** — third place in the Smart Home robotics league.
 - **FIRA World Robotics Competition · 2023** — first place in branding, Innovation and Business League.
 
 Further education, experience and competition details are available on [LinkedIn](https://www.linkedin.com/in/seyedmohammadrezamiremadi/).
